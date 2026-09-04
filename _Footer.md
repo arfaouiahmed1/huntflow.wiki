@@ -1,0 +1,1 @@
+HUNTFLOW is local-first, single-user software. Review [[Data and Privacy]] and [[Development and PRs]] before operating or contributing.
